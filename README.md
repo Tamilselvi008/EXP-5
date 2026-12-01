@@ -61,13 +61,14 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+<img width="1299" height="597" alt="line" src="https://github.com/user-attachments/assets/7b39c140-20ff-457c-ba14-aa3dd4a952b8" />
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-*[ Insert the load regulation circuit diagram here ]*
+<img width="1600" height="800" alt="load" src="https://github.com/user-attachments/assets/fcc206cf-ded4-41df-8f1f-bed17dc49f1a" />
+
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -77,43 +78,43 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+<img width="1920" height="1080" alt="Screenshot (519)" src="https://github.com/user-attachments/assets/228e0f21-8e01-4840-897b-e6a475a421d1" />
 
 **Figure 3:** Proteus simulation – line regulation
 
 ### B. Load regulation – simulation
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="1920" height="1080" alt="Screenshot (537)" src="https://github.com/user-attachments/assets/b12c071c-c15e-45ab-a92a-b502763be54a" />
 
 **Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### A. Line regulation (RL = 100 Ω, constant)
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |2.00 |1.00 |
+| 2 |3.00 |1.50 |
+| 3 |4.00|2.00 |
+| 4 |5.00 |2.50 |
+| 5 |7.00 |3.50 |
+| 6 |10.0 |5.00|
+| 7 |13.0 |6.22 |
+| 8 |14.0 |6.24 |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load regulation (Vin =18 V, constant; VNL = V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |80.0 |8.00 |
+| 2 |85.0 |8.27 |
+| 3 |95.0 |8.77 |
+| 4 |100 |9.00 |
+| 5 |150 |10.8 |
+| 6 |170 |11.3 |
+| 7 |180 |11.6 |
+| 8 |190 |11.8 |
 
 ## FORMULAE
 
